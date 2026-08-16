@@ -1,0 +1,16 @@
+{
+  "name": "HomiGo — A Friend to Every Home",
+  "short_name": "HomiGo",
+  "description": "Kannur's organized home services company. Verified staff for cleaning, maid help, AC service and maintenance.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#033D3D",
+  "theme_color": "#033D3D",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "500x500",
+      "type": "image/png"
+    }
+  ]
+}
