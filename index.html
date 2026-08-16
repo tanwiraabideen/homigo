@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  HomiGo — built from PRODUCT.md + DESIGN.md (established world, no direction change).
+  WhatsApp/call number is real: +91 90372 64401. Remaining placeholders flagged inline
+  with PLACEHOLDER / sample / TODO comments: Google review copy + rating, before/after
+  and staff photo captions, footer hours, and the service-area locality list.
+-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomiGo — A Friend to Every Home | Kannur's Organized Home Services</title>
+<meta name="description" content="Verified, trained help for AC service, house cleaning, maintenance and more — right here in Kannur. Message HomiGo on WhatsApp and we'll take it from there.">
+<meta property="og:title" content="HomiGo — A Friend to Every Home">
+<meta property="og:description" content="Kannur's first organized home services company. Verified staff, warranty-backed work, booked over WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="preload" href="assets/fonts/bricolage-grotesque-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============================== ICON SPRITE ============================== -->
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+  <defs>
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.85.5 3.63 1.43 5.2L2 22l4.99-1.53a9.87 9.87 0 0 0 5.05 1.38h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.51 2 12.04 2Zm0 18.02h-.01a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.06.94.94-2.99-.19-.31a8.08 8.08 0 0 1-1.25-4.34c0-4.48 3.65-8.13 8.13-8.13 2.17 0 4.21.85 5.74 2.38a8.07 8.07 0 0 1 2.38 5.74c0 4.48-3.65 8.03-8.13 8.03Zm4.47-6.09c-.24-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.24-.63.79-.78.95-.14.16-.28.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.44-1.35-1.68-.14-.24-.02-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.81-.2-.48-.4-.41-.55-.42-.14-.01-.31-.01-.47-.01-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02 0 1.19.87 2.34.99 2.5.12.16 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.44-.59 1.64-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28Z"/></symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.3 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C11.5 21 3 12.5 3 2c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.3 1.1L6.6 10.8Z"/></symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.8.7-5.1 4.6 1.5 6.7L12 17.6l-6.1 3.1 1.5-6.7-5.1-4.6 6.8-.7L12 2.5Z"/></symbol>
+    <symbol id="icon-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><path fill="none" stroke="#F5F7F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7.5 12.5l3 3 6-6.5"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" d="M5 5l14 14M19 5L5 19"/></symbol>
+    <symbol id="icon-ac" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.75"/><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" d="M6 17c0 1.5 1 2.5 1 2.5M11 17c0 1.5 1 2.5 1 2.5M16 17c0 1.5 1 2.5 1 2.5"/></symbol>
+    <symbol id="icon-key" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M15.5 8.5a3.5 3.5 0 1 1-4.95 4.95L4 20v-3h-2v-2h2l6.55-6.55A3.5 3.5 0 0 1 15.5 8.5Z"/><circle cx="16" cy="8" r="0.9" fill="currentColor"/></symbol>
+    <symbol id="icon-sparkle" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c.4 3.6 1.4 4.6 5 5-3.6.4-4.6 1.4-5 5-.4-3.6-1.4-4.6-5-5 3.6-.4 4.6-1.4 5-5Z"/><path fill="currentColor" d="M19 14c.2 1.8.7 2.3 2.5 2.5-1.8.2-2.3.7-2.5 2.5-.2-1.8-.7-2.3-2.5-2.5 1.8-.2 2.3-.7 2.5-2.5Z"/></symbol>
+    <symbol id="icon-wrench" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M20.5 6.5a4 4 0 0 1-5.4 5.4L7 20l-3-3 8-8a4 4 0 0 1 5.4-5.4l-2.8 2.8 1.4 1.4 2.9-2.9Z"/></symbol>
+    <symbol id="icon-paint" viewBox="0 0 24 24"><rect x="3" y="4" width="12" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.75"/><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" d="M9 10v3.5"/><rect x="7" y="13.5" width="4" height="7" rx="1" fill="none" stroke="currentColor" stroke-width="1.75"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.3" fill="none" stroke="currentColor" stroke-width="1.75"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.75"/><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3.5 2"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.75"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.75"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="icon-facebook" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M15 8.5h-2c-.6 0-1 .4-1 1V12h3l-.4 3H12v7h-3v-7H7v-3h2V9.2C9 6.9 10.4 5.5 12.6 5.5H15v3Z"/></symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5.5c0 4.5-3 7.5-7 9.5-4-2-7-5-7-9.5V6l7-3Z"/><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4.5"/></symbol>
+    <symbol id="icon-badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5" fill="none" stroke="currentColor" stroke-width="1.75"/><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M9 13.5L7 21l5-2.5L17 21l-2-7.5"/></symbol>
+    <symbol id="icon-tag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12.6 3H4v8.6L14.4 22 21 15.4 12.6 3Z"/><circle cx="8" cy="7.5" r="1.3" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="icon-user-check" viewBox="0 0 24 24"><circle cx="10" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="1.75"/><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3.5 20c0-3.6 3-6 6.5-6M15.5 15.5l2 2 3.5-4"/></symbol>
+    <symbol id="icon-support" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13.5" width="4" height="6" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.75"/><rect x="17" y="13.5" width="4" height="6" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.75"/><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" d="M19 19.5v.5a2 2 0 0 1-2 2h-2.5"/></symbol>
+    <symbol id="icon-chevron-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.75"/><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="m4 7 8 6 8-6"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============================== HEADER ============================== -->
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a href="#main" class="logo">HomiGo</a>
+
+    <nav class="site-nav" aria-label="Primary">
+      <ul style="display:flex; gap:inherit;">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why-homigo">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="contact-dropdown btn--header">
+        <button class="btn btn--primary" type="button" id="contact-toggle" aria-expanded="false" aria-controls="contact-menu">
+          Contact Us
+          <svg class="icon" width="16" height="16"><use href="#icon-chevron-down"/></svg>
+        </button>
+        <div class="contact-menu" id="contact-menu" role="menu" aria-labelledby="contact-toggle">
+          <a role="menuitem" data-cta="header-whatsapp"
+             href="https://wa.me/919037264401?text=Hi%20HomiGo%2C%20I%27d%20like%20to%20book%20a%20service">
+            <svg class="icon" width="18" height="18"><use href="#icon-whatsapp"/></svg>
+            WhatsApp
+          </a>
+          <a role="menuitem" data-cta="header-call" href="tel:+919037264401">
+            <svg class="icon" width="18" height="18"><use href="#icon-phone"/></svg>
+            Call Now
+          </a>
+        </div>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <svg class="icon icon--menu"><use href="#icon-menu"/></svg>
+        <svg class="icon icon--close"><use href="#icon-close"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+    <div class="container">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why-homigo">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ============================== HERO ============================== -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div data-reveal>
+        <h1 class="hero__headline">Kannur's first organized home service</h1>
+        <p class="hero__tagline">A Friend to Every Home</p>
+        <p class="hero__positioning">Verified, trained help for the jobs around the house you don't want to hand to a stranger.</p>
+        <p class="hero__services">Deep Cleaning · House Maid · AC Service · Annual Maintenance · Painting</p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" data-cta="hero-whatsapp"
+             href="https://wa.me/919037264401?text=Hi%20HomiGo%2C%20I%27d%20like%20to%20book%20a%20service">
+            <svg class="icon" width="20" height="20"><use href="#icon-whatsapp"/></svg>
+            Message on WhatsApp
+          </a>
+          <a class="btn btn--secondary" data-cta="hero-call" href="tel:+919037264401">
+            <svg class="icon" width="20" height="20"><use href="#icon-phone"/></svg>
+            Call Now
+          </a>
+        </div>
+
+        <ul class="trust-badges">
+          <li class="trust-badge"><svg class="icon" width="22" height="22"><use href="#icon-user-check"/></svg>Trained &amp; Verified <span class="brand">HomiGo</span> Friends</li>
+          <li class="trust-badge"><svg class="icon" width="22" height="22"><use href="#icon-clock"/></svg>Timely Fulfilment</li>
+          <li class="trust-badge"><svg class="icon" width="22" height="22"><use href="#icon-support"/></svg>Dedicated Customer Support</li>
+        </ul>
+
+        <div class="hero__proof">
+          <div class="avatar-row" aria-hidden="true">
+            <span class="avatar-row__item">R</span>
+            <span class="avatar-row__item">A</span>
+            <span class="avatar-row__item">S</span>
+            <span class="avatar-row__item">M</span>
+          </div>
+          <p class="hero__rating-text">
+            <span class="hero__rating-stars" aria-hidden="true">
+              <svg class="icon" width="15" height="15"><use href="#icon-star"/></svg>
+              <svg class="icon" width="15" height="15"><use href="#icon-star"/></svg>
+              <svg class="icon" width="15" height="15"><use href="#icon-star"/></svg>
+              <svg class="icon" width="15" height="15"><use href="#icon-star"/></svg>
+              <svg class="icon" width="15" height="15"><use href="#icon-star"/></svg>
+            </span>
+            <!-- PLACEHOLDER rating — replace with real Google rating + review count -->
+            <strong>4.8</strong> from our customers<br>
+            <span class="caption">rated on Google</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="hero__media" data-reveal>
+        <div class="hero__photo">
+          <picture>
+            <source srcset="assets/images/staff-hero.webp" type="image/webp">
+            <img src="assets/images/staff-hero.jpg"
+                 alt="Two HomiGo staff members in branded teal uniforms, tool belt and cleaning kit in hand, smiling inside a home"
+                 width="1300" height="1040" loading="eager" fetchpriority="high">
+          </picture>
+        </div>
+
+        <div class="review-chip review-chip--top">
+          <span class="review-chip__avatar" aria-hidden="true">S</span>
+          <div class="review-chip__body">
+            <p class="review-chip__name">Sneha</p>
+            <p class="review-chip__meta">
+              <svg class="icon" width="12" height="12"><use href="#icon-star"/></svg>
+              5.0 · Google review
+            </p>
+          </div>
+        </div>
+
+        <div class="review-chip review-chip--bottom">
+          <span class="review-chip__avatar" aria-hidden="true">S</span>
+          <div class="review-chip__body">
+            <p class="review-chip__name">Shahraza</p>
+            <p class="review-chip__meta">
+              <svg class="icon" width="12" height="12"><use href="#icon-star"/></svg>
+              5.0 · Google review
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== SERVICES ============================== -->
+  <section id="services" class="section" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <h2 id="services-heading">What We Take Care Of</h2>
+        <p class="subhead" style="margin-top: var(--space-3);">Tell us what's needed. We'll send the right person.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card" data-reveal>
+          <div class="service-card__head">
+            <span class="service-card__icon"><svg class="icon" width="24" height="24"><use href="#icon-sparkle"/></svg></span>
+            <h3 class="service-card__name">Deep Cleaning</h3>
+          </div>
+          <p>A full top-to-bottom clean, ahead of a housewarming, for move-ins, festivals, or a fresh start.</p>
+          <a class="text-link" data-cta="service-deep-cleaning"
+             href="https://wa.me/919037264401?text=Hi%20HomiGo%2C%20I%27d%20like%20to%20book%20Deep%20Cleaning">
+            Book on WhatsApp <svg class="icon" width="18" height="18"><use href="#icon-arrow"/></svg>
+          </a>
+        </article>
+
+        <article class="service-card" data-reveal>
+          <div class="service-card__head">
+            <span class="service-card__icon"><svg class="icon" width="24" height="24"><use href="#icon-key"/></svg></span>
+            <h3 class="service-card__name">House Maid</h3>
+          </div>
+          <p>Reliable daily help, from someone you'd trust with your keys.</p>
+          <a class="text-link" data-cta="service-maid"
+             href="https://wa.me/919037264401?text=Hi%20HomiGo%2C%20I%27d%20like%20to%20book%20House%20Maid%20service">
+            Book on WhatsApp <svg class="icon" width="18" height="18"><use href="#icon-arrow"/></svg>
+          </a>
+        </article>
+
+        <article class="service-card" data-reveal>
+          <div class="service-card__head">
+            <span class="service-card__icon"><svg class="icon" width="24" height="24"><use href="#icon-ac"/></svg></span>
+            <h3 class="service-card__name">AC Service</h3>
+          </div>
+          <p>Regular service, gas top-up, and repairs — so the cool air keeps coming.</p>
+          <a class="text-link" data-cta="service-ac"
+             href="https://wa.me/919037264401?text=Hi%20HomiGo%2C%20I%27d%20like%20to%20book%20AC%20Service">
+            Book on WhatsApp <svg class="icon" width="18" height="18"><use href="#icon-arrow"/></svg>
+          </a>
+        </article>
+
+        <article class="service-card" data-reveal>
+          <div class="service-card__head">
+            <span class="service-card__icon"><svg class="icon" width="24" height="24"><use href="#icon-wrench"/></svg></span>
+            <h3 class="service-card__name">Annual Maintenance</h3>
+          </div>
+          <p>One yearly plan for AC, plumbing, and electrical — nothing falls through the cracks.</p>
+          <a class="text-link" data-cta="service-amc"
+             href="https://wa.me/919037264401?text=Hi%20HomiGo%2C%20I%27d%20like%20to%20know%20more%20about%20Annual%20Maintenance%20Contracts">
+            Ask on WhatsApp <svg class="icon" width="18" height="18"><use href="#icon-arrow"/></svg>
+          </a>
+        </article>
+
+        <article class="service-card service-card--soon" data-reveal>
+          <div class="service-card__head">
+            <span class="service-card__icon"><svg class="icon" width="24" height="24"><use href="#icon-paint"/></svg></span>
+            <h3 class="service-card__name">Painting</h3>
+          </div>
+          <span class="pill-tag">Coming Soon</span>
+          <p>Interior and exterior painting, done properly. Tell us you're interested and we'll call when we launch.</p>
+          <a class="text-link" data-cta="service-painting-waitlist"
+             href="https://wa.me/919037264401?text=Hi%20HomiGo%2C%20I%27d%20like%20to%20be%20notified%20when%20Painting%20service%20is%20available">
+            Get notified <svg class="icon" width="18" height="18"><use href="#icon-arrow"/></svg>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== WHY HOMIGO ============================== -->
+  <section id="why-homigo" class="section" aria-labelledby="why-heading">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <h2 id="why-heading">Why <span class="brand">HomiGo</span></h2>
+        <p class="subhead" style="margin-top: var(--space-3);">The questions every family asks before letting someone in. Answered up front.</p>
+      </div>
+
+      <div class="trust-list">
+        <div class="trust-item" data-reveal>
+          <span class="trust-item__icon"><svg class="icon" width="26" height="26"><use href="#icon-user-check"/></svg></span>
+          <div>
+            <h3>Verified, Every Time</h3>
+            <p>ID-checked and background-verified staff. You'll know exactly who's walking through your door.</p>
+          </div>
+        </div>
+        <div class="trust-item" data-reveal>
+          <span class="trust-item__icon"><svg class="icon" width="26" height="26"><use href="#icon-badge"/></svg></span>
+          <div>
+            <h3>Trained Professionals</h3>
+            <p>Every friend on our team is trained for the job, not learning on your time.</p>
+          </div>
+        </div>
+        <div class="trust-item" data-reveal>
+          <span class="trust-item__icon"><svg class="icon" width="26" height="26"><use href="#icon-clock"/></svg></span>
+          <div>
+            <h3>On Time, On Purpose</h3>
+            <p>We'll be there at 10, not "sometime in the morning."</p>
+          </div>
+        </div>
+        <div class="trust-item" data-reveal>
+          <span class="trust-item__icon"><svg class="icon" width="26" height="26"><use href="#icon-tag"/></svg></span>
+          <div>
+            <h3>Transparent Pricing</h3>
+            <p>The price we quote is the price you pay. No surprises once the work has started.</p>
+          </div>
+        </div>
+        <div class="trust-item" data-reveal>
+          <span class="trust-item__icon"><svg class="icon" width="26" height="26"><use href="#icon-shield"/></svg></span>
+          <div>
+            <h3>Warranty Backed</h3>
+            <p>If something isn't right, we come back and make it right. That's the promise.</p>
+          </div>
+        </div>
+        <div class="trust-item" data-reveal>
+          <span class="trust-item__icon"><svg class="icon" width="26" height="26"><use href="#icon-key"/></svg></span>
+          <div>
+            <h3>Local, Not a Call Centre</h3>
+            <p>Kannur people, serving Kannur homes. Talk to us in Malayalam if that's easier.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== REVIEWS ============================== -->
+  <section id="reviews" class="section" aria-labelledby="reviews-heading">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <h2 id="reviews-heading">From Kannur Homes</h2>
+        <p class="subhead" style="margin-top: var(--space-3);">Real reviews from our Google Business profile.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card review-card--featured" data-reveal>
+          <span class="review-card__stars" aria-hidden="true">
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+          </span>
+          <p class="review-card__quote">"Booked a deep cleaning service with <span class="brand">HomiGo</span>, and the service was great 👍 My rented apartment was in pretty bad shape and desperately needed a proper deep cleaning. <span class="brand">HomiGo</span> did a really thorough job and got the whole house looking clean again. Definitely a reliable home cleaning service, would recommend <span class="brand">HomiGo</span> for anyone with a cleaning requirement."</p>
+          <div class="review-card__person">
+            <span class="review-card__avatar" aria-hidden="true">S</span>
+            <div>
+              <p class="review-card__name">Safuvan</p>
+            </div>
+          </div>
+          <p class="review-card__sample">Google review</p>
+        </article>
+
+        <article class="review-card review-card--a" data-reveal>
+          <span class="review-card__stars" aria-hidden="true">
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+          </span>
+          <p class="review-card__quote">"I'm satisfied with the house cleaning service. They arrived on time and did a detailed and thorough cleaning of everything. Overall, I'm happy with the service and would definitely recommend them."</p>
+          <div class="review-card__person">
+            <span class="review-card__avatar" aria-hidden="true">M</span>
+            <div>
+              <p class="review-card__name">Maseer</p>
+            </div>
+          </div>
+          <p class="review-card__sample">Google review</p>
+        </article>
+
+        <article class="review-card review-card--b" data-reveal>
+          <span class="review-card__stars" aria-hidden="true">
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+          </span>
+          <p class="review-card__quote">"Best cleaning service and great staff."</p>
+          <div class="review-card__person">
+            <span class="review-card__avatar" aria-hidden="true">S</span>
+            <div>
+              <p class="review-card__name">Sneha</p>
+            </div>
+          </div>
+          <p class="review-card__sample">Google review</p>
+        </article>
+
+        <article class="review-card review-card--c" data-reveal>
+          <span class="review-card__stars" aria-hidden="true">
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+            <svg class="icon" width="16" height="16"><use href="#icon-star"/></svg>
+          </span>
+          <p class="review-card__quote">"Their service was really good. The staff was very kind. Affordable price."</p>
+          <div class="review-card__person">
+            <span class="review-card__avatar" aria-hidden="true">S</span>
+            <div>
+              <p class="review-card__name">Shahraza</p>
+            </div>
+          </div>
+          <p class="review-card__sample">Google review</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== SERVICE AREA ============================== -->
+  <section class="section section--tight" aria-labelledby="area-heading">
+    <div class="container">
+      <div data-reveal>
+        <h2 id="area-heading">Serving Kannur</h2>
+        <p class="subhead" style="margin-top: var(--space-3); max-width: 60ch;">Right now we're focused on doing right by our own neighbourhood, not spreading thin across the map.</p>
+
+        <!-- PLACEHOLDER locality list — confirm actual coverage areas before shipping -->
+        <div class="area-list">
+          <span class="area-pill"><svg class="icon" width="18" height="18"><use href="#icon-pin"/></svg>Kannur Town</span>
+          <span class="area-pill"><svg class="icon" width="18" height="18"><use href="#icon-pin"/></svg>Thottada</span>
+          <span class="area-pill"><svg class="icon" width="18" height="18"><use href="#icon-pin"/></svg>Chovva</span>
+          <span class="area-pill"><svg class="icon" width="18" height="18"><use href="#icon-pin"/></svg>Pallikkunnu</span>
+          <span class="area-pill"><svg class="icon" width="18" height="18"><use href="#icon-pin"/></svg>Thalassery Road</span>
+          <span class="area-pill"><svg class="icon" width="18" height="18"><use href="#icon-pin"/></svg>Edakkad</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== FINAL CTA ============================== -->
+  <section id="contact" class="section final-cta">
+    <div class="container" data-reveal>
+      <p class="final-cta__brand">HomiGo <span>— A Friend to Every Home</span></p>
+      <h2>One Message Away</h2>
+      <p class="final-cta__sub">Tell us what you need. We'll take it from there.</p>
+      <div class="final-cta__actions">
+        <a class="btn btn--primary" data-cta="final-whatsapp" style="background: var(--white-50); color: var(--teal-900);"
+           href="https://wa.me/919037264401?text=Hi%20HomiGo%2C%20I%27d%20like%20some%20help%20around%20the%20house">
+          <svg class="icon" width="20" height="20"><use href="#icon-whatsapp"/></svg>
+          Message <span class="brand">HomiGo</span> on WhatsApp
+        </a>
+        <a class="final-cta__phone" data-cta="final-call" href="tel:+919037264401">
+          Prefer to call? +91 90372 64401
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo">HomiGo</span>
+        <p>A Friend to Every Home. Kannur's organized home services company — verified people, warranty-backed work.</p>
+        <div class="footer-social">
+          <!-- PLACEHOLDER social links -->
+          <a href="#" aria-label="HomiGo on Instagram"><svg class="icon" width="18" height="18"><use href="#icon-instagram"/></svg></a>
+          <a href="#" aria-label="HomiGo on Facebook"><svg class="icon" width="18" height="18"><use href="#icon-facebook"/></svg></a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Contact</h3>
+        <ul class="footer-list">
+          <li class="footer-contact-item">
+            <svg class="icon" width="18" height="18"><use href="#icon-whatsapp"/></svg>
+            <a href="https://wa.me/919037264401" data-cta="footer-whatsapp">+91 90372 64401</a>
+          </li>
+          <li class="footer-contact-item">
+            <svg class="icon" width="18" height="18"><use href="#icon-mail"/></svg>
+            <a href="mailto:Homigoindia@gmail.com" data-cta="footer-email">Homigoindia@gmail.com</a>
+          </li>
+          <li class="footer-contact-item">
+            <svg class="icon" width="18" height="18"><use href="#icon-pin"/></svg>
+            <span>Kannur, Kerala</span>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Services</h3>
+        <ul class="footer-list">
+          <li><a href="#services">Deep Cleaning</a></li>
+          <li><a href="#services">House Maid</a></li>
+          <li><a href="#services">AC Service</a></li>
+          <li><a href="#services">Annual Maintenance</a></li>
+          <li><a href="#services">Painting (Soon)</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading brand">HomiGo</h3>
+        <ul class="footer-list">
+          <li><a href="#why-homigo">About</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> <span class="brand">HomiGo</span>. All rights reserved.</span>
+      <span>Kannur, Kerala</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================== STICKY MOBILE CTA ============================== -->
+<div class="mobile-cta-bar" role="region" aria-label="Quick contact">
+  <a class="btn btn--secondary btn--compact" data-cta="sticky-call" href="tel:+919037264401">
+    <svg class="icon" width="18" height="18"><use href="#icon-phone"/></svg>
+    Call
+  </a>
+  <a class="btn btn--primary btn--compact" data-cta="sticky-whatsapp"
+     href="https://wa.me/919037264401?text=Hi%20HomiGo%2C%20I%27d%20like%20some%20help%20around%20the%20house">
+    <svg class="icon" width="18" height="18"><use href="#icon-whatsapp"/></svg>
+    WhatsApp
+  </a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
